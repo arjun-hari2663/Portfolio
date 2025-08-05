@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #0D1321
+}
+.navg {
+    display: flex;
+    gap: 90px;
+     background-color: #1c1f2a;
+     height: 90px;
+     width: 1540px;
+}
+.hea {
+    font-size: 24px;
+    margin-left: 60px;
+    margin-top: 12px;
+}
+.mer {
+    font-size: 19px;
+}
+.aeh {
+   font-size: 22px; 
+   margin-left: 250px;
+   margin-top: 24px;
+
+}
+p {
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+ }
+ h2{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+ }
+h4{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+.navg :hover {
+    color: aqua;
+}
+ .em {
+    margin-left: 40px;
+    padding: 10px;
+}
+.hom {
+    margin-top: 70px;
+    margin-left: 70px;
+    border: 1px solid;
+    width: 280px;
+    height: 400px;
+    padding: 30px;
+    border-radius: 20px;
+     background-color: #1c1f2a;
+}
+.re {
+     border: 1px solid;
+    width: 680px;
+    height: 400px;
+     margin-top: 70px;
+    margin-left: 70px;
+      background-color: #1c1f2a;
+       padding: 30px;
+
+}
+.main {
+    display: flex;
+    gap: 100px;
+}
+.hh {
+    font-size: 35px;
+}
+.ed {
+    font-size: 25px;
+}
+.dd {
+    font-size: 20px;
+}
+.yr {
+    color: orange;
+}
